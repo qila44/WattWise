@@ -38,7 +38,7 @@ public class AboutActivity extends AppCompatActivity {
         textGithub.setOnClickListener(v -> {
 
             Intent intent = new Intent(Intent.ACTION_VIEW,
-                    Uri.parse("https://github.com/"));
+                    Uri.parse("https://github.com/qila44/WattWise"));
 
             startActivity(intent);
         });

@@ -105,7 +105,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="View Project on GitHub"
+                android:text="https://github.com/qila44/WattWise"
                 android:textSize="16sp"
                 android:textStyle="bold"
                 android:textColor="#087F7B"
