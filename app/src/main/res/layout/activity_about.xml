@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F7F8"
+    tools:context=".AboutActivity">
+
+    <include layout="@layout/toolbar_wattwise" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About WattWise"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#123344" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your personal electricity bill calculator."
+            android:textSize="14sp"
+            android:textColor="#64748B"
+            android:layout_marginBottom="24dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/imageProfile"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/student_photo"
+                android:scaleType="centerCrop"
+                android:contentDescription="Student profile picture"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:id="@+id/textStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nur Aqilah Binti Muhammad Fadzli Farid"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#123344"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/textStudentId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student ID: 2024276046"
+                android:textSize="14sp"
+                android:textColor="#64748B"
+                android:gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DCEBEA"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ICT602"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#123344"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mobile Technology and Development"
+                android:textSize="14sp"
+                android:textColor="#64748B"
+                android:gravity="center"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:id="@+id/textGithub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="View Project on GitHub"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#087F7B"
+                android:gravity="center"
+                android:padding="10dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use WattWise"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#123344"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select your billing month from the dropdown list.\n\n2. Enter the electricity usage between 1 and 1000 kWh.\n\n3. Adjust the rebate percentage using the slider (0% - 5%).\n\n4. Press Calculate to display the total charges and final cost after rebate.\n\n5. Press Save Bill to store your electricity bill.\n\n6. Open Bill History to view your saved records.\n\n7. Select a record to view its complete details.\n\n8. Press Edit Bill to modify a saved record or Delete Bill to remove it."
+                android:textSize="15sp"
+                android:textColor="#123344"
+                android:lineSpacingExtra="3dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 WattWise. All rights reserved."
+            android:textSize="12sp"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#123344" />
+
+    </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
